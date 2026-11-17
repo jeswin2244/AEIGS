@@ -1,0 +1,14 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+sounddevice>=0.4.6
+SpeechRecognition>=3.10.0
+tensorflow>=2.13.0
+tensorflow-hub>=0.14.0
+twilio>=8.5.0
+python-dotenv>=1.0.0
+PySide6>=6.5.0
+roboflow>=1.1.0
+requests>=2.31.0

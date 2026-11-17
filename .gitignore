@@ -1,0 +1,40 @@
+# Environment and sensitive secrets
+.env
+*.env
+!.env.example
+
+# Python runtime & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Large datasets & YOLO training outputs
+aegis_weapons_dataset/
+temp_*/
+runs/
+
+# Base pretrained weights auto-downloaded by YOLO
+yolov8n.pt
+
+# Runtime temporary state and logs
+aegis_state.json
+*.log
+
+# Windows shortcuts & OS / IDE artifacts
+*.lnk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
